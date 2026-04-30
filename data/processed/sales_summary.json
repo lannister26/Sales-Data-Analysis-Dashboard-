@@ -1,0 +1,613 @@
+{
+  "kpis": {
+    "revenue": 8206321.15,
+    "profit": 3354311.16,
+    "orders": 12636,
+    "completed_orders": 12047,
+    "units": 34776,
+    "customers": 1350,
+    "average_order_value": 681.19,
+    "profit_margin_pct": 40.9,
+    "return_rate_pct": 4.7
+  },
+  "monthly": [
+    {
+      "month": "2023-01",
+      "revenue": 213120.7,
+      "profit": 83205.93,
+      "orders": 253,
+      "return_rate_pct": 1.6,
+      "growth_pct": null
+    },
+    {
+      "month": "2023-02",
+      "revenue": 173164.05,
+      "profit": 67362.52,
+      "orders": 228,
+      "return_rate_pct": 4.4,
+      "growth_pct": -18.7
+    },
+    {
+      "month": "2023-03",
+      "revenue": 212104.1,
+      "profit": 86437.27,
+      "orders": 294,
+      "return_rate_pct": 3.1,
+      "growth_pct": 22.5
+    },
+    {
+      "month": "2023-04",
+      "revenue": 155424.5,
+      "profit": 62561.4,
+      "orders": 249,
+      "return_rate_pct": 8.8,
+      "growth_pct": -26.7
+    },
+    {
+      "month": "2023-05",
+      "revenue": 214314.95,
+      "profit": 88340.89,
+      "orders": 283,
+      "return_rate_pct": 3.5,
+      "growth_pct": 37.9
+    },
+    {
+      "month": "2023-06",
+      "revenue": 242137.3,
+      "profit": 96221.43,
+      "orders": 321,
+      "return_rate_pct": 1.6,
+      "growth_pct": 13.0
+    },
+    {
+      "month": "2023-07",
+      "revenue": 220261.75,
+      "profit": 94680.97,
+      "orders": 366,
+      "return_rate_pct": 6.0,
+      "growth_pct": -9.0
+    },
+    {
+      "month": "2023-08",
+      "revenue": 213020.35,
+      "profit": 88696.85,
+      "orders": 309,
+      "return_rate_pct": 4.9,
+      "growth_pct": -3.3
+    },
+    {
+      "month": "2023-09",
+      "revenue": 187859.45,
+      "profit": 79704.94,
+      "orders": 300,
+      "return_rate_pct": 5.7,
+      "growth_pct": -11.8
+    },
+    {
+      "month": "2023-10",
+      "revenue": 325797.75,
+      "profit": 135765.5,
+      "orders": 436,
+      "return_rate_pct": 3.0,
+      "growth_pct": 73.4
+    },
+    {
+      "month": "2023-11",
+      "revenue": 273059.6,
+      "profit": 104897.04,
+      "orders": 428,
+      "return_rate_pct": 5.1,
+      "growth_pct": -16.2
+    },
+    {
+      "month": "2023-12",
+      "revenue": 261889.2,
+      "profit": 101279.62,
+      "orders": 429,
+      "return_rate_pct": 5.4,
+      "growth_pct": -4.1
+    },
+    {
+      "month": "2024-01",
+      "revenue": 177716.6,
+      "profit": 74343.71,
+      "orders": 289,
+      "return_rate_pct": 7.3,
+      "growth_pct": -32.1
+    },
+    {
+      "month": "2024-02",
+      "revenue": 224369.85,
+      "profit": 92005.45,
+      "orders": 296,
+      "return_rate_pct": 4.7,
+      "growth_pct": 26.3
+    },
+    {
+      "month": "2024-03",
+      "revenue": 187681.3,
+      "profit": 77677.33,
+      "orders": 307,
+      "return_rate_pct": 2.6,
+      "growth_pct": -16.4
+    },
+    {
+      "month": "2024-04",
+      "revenue": 245844.0,
+      "profit": 100299.24,
+      "orders": 341,
+      "return_rate_pct": 7.0,
+      "growth_pct": 31.0
+    },
+    {
+      "month": "2024-05",
+      "revenue": 179535.05,
+      "profit": 76466.34,
+      "orders": 310,
+      "return_rate_pct": 4.2,
+      "growth_pct": -27.0
+    },
+    {
+      "month": "2024-06",
+      "revenue": 207405.45,
+      "profit": 87561.52,
+      "orders": 352,
+      "return_rate_pct": 4.5,
+      "growth_pct": 15.5
+    },
+    {
+      "month": "2024-07",
+      "revenue": 245584.15,
+      "profit": 102820.28,
+      "orders": 388,
+      "return_rate_pct": 3.6,
+      "growth_pct": 18.4
+    },
+    {
+      "month": "2024-08",
+      "revenue": 217203.5,
+      "profit": 88269.92,
+      "orders": 321,
+      "return_rate_pct": 5.3,
+      "growth_pct": -11.6
+    },
+    {
+      "month": "2024-09",
+      "revenue": 206138.15,
+      "profit": 86141.69,
+      "orders": 305,
+      "return_rate_pct": 4.9,
+      "growth_pct": -5.1
+    },
+    {
+      "month": "2024-10",
+      "revenue": 311884.1,
+      "profit": 130543.64,
+      "orders": 500,
+      "return_rate_pct": 3.0,
+      "growth_pct": 51.3
+    },
+    {
+      "month": "2024-11",
+      "revenue": 317920.35,
+      "profit": 120877.12,
+      "orders": 486,
+      "return_rate_pct": 4.3,
+      "growth_pct": 1.9
+    },
+    {
+      "month": "2024-12",
+      "revenue": 245543.55,
+      "profit": 96828.91,
+      "orders": 435,
+      "return_rate_pct": 4.8,
+      "growth_pct": -22.8
+    },
+    {
+      "month": "2025-01",
+      "revenue": 206876.85,
+      "profit": 84484.63,
+      "orders": 338,
+      "return_rate_pct": 5.3,
+      "growth_pct": -15.7
+    },
+    {
+      "month": "2025-02",
+      "revenue": 227108.85,
+      "profit": 93156.49,
+      "orders": 286,
+      "return_rate_pct": 5.6,
+      "growth_pct": 9.8
+    },
+    {
+      "month": "2025-03",
+      "revenue": 220219.85,
+      "profit": 94673.68,
+      "orders": 344,
+      "return_rate_pct": 5.2,
+      "growth_pct": -3.0
+    },
+    {
+      "month": "2025-04",
+      "revenue": 197534.6,
+      "profit": 83182.64,
+      "orders": 299,
+      "return_rate_pct": 5.0,
+      "growth_pct": -10.3
+    },
+    {
+      "month": "2025-05",
+      "revenue": 203798.0,
+      "profit": 85622.75,
+      "orders": 322,
+      "return_rate_pct": 4.3,
+      "growth_pct": 3.2
+    },
+    {
+      "month": "2025-06",
+      "revenue": 258327.8,
+      "profit": 109500.21,
+      "orders": 396,
+      "return_rate_pct": 2.8,
+      "growth_pct": 26.8
+    },
+    {
+      "month": "2025-07",
+      "revenue": 241763.55,
+      "profit": 98159.33,
+      "orders": 389,
+      "return_rate_pct": 4.9,
+      "growth_pct": -6.4
+    },
+    {
+      "month": "2025-08",
+      "revenue": 214800.15,
+      "profit": 90164.69,
+      "orders": 332,
+      "return_rate_pct": 5.7,
+      "growth_pct": -11.2
+    },
+    {
+      "month": "2025-09",
+      "revenue": 197668.2,
+      "profit": 81734.62,
+      "orders": 317,
+      "return_rate_pct": 4.7,
+      "growth_pct": -8.0
+    },
+    {
+      "month": "2025-10",
+      "revenue": 265753.8,
+      "profit": 109703.61,
+      "orders": 443,
+      "return_rate_pct": 3.8,
+      "growth_pct": 34.4
+    },
+    {
+      "month": "2025-11",
+      "revenue": 222962.8,
+      "profit": 89081.25,
+      "orders": 443,
+      "return_rate_pct": 5.6,
+      "growth_pct": -16.1
+    },
+    {
+      "month": "2025-12",
+      "revenue": 290526.95,
+      "profit": 111857.75,
+      "orders": 501,
+      "return_rate_pct": 6.2,
+      "growth_pct": 30.3
+    }
+  ],
+  "top_products": [
+    {
+      "name": "Apex Laptop Pro 14",
+      "revenue": 2832877.3,
+      "profit": 939475.38,
+      "orders": 968,
+      "units": 2685,
+      "margin_pct": 33.2,
+      "return_rate_pct": 5.4
+    },
+    {
+      "name": "Apex Laptop Air 13",
+      "revenue": 1950919.9,
+      "profit": 639456.42,
+      "orders": 878,
+      "units": 2396,
+      "margin_pct": 32.8,
+      "return_rate_pct": 2.6
+    },
+    {
+      "name": "Atlas Standing Desk",
+      "revenue": 626409.0,
+      "profit": 303698.21,
+      "orders": 458,
+      "units": 1266,
+      "margin_pct": 48.5,
+      "return_rate_pct": 3.7
+    },
+    {
+      "name": "Ergo Office Chair",
+      "revenue": 475304.4,
+      "profit": 233767.71,
+      "orders": 718,
+      "units": 1931,
+      "margin_pct": 49.2,
+      "return_rate_pct": 4.3
+    },
+    {
+      "name": "Nova Noise-Cancel Headphones",
+      "revenue": 376114.8,
+      "profit": 194642.35,
+      "orders": 868,
+      "units": 2432,
+      "margin_pct": 51.8,
+      "return_rate_pct": 4.8
+    },
+    {
+      "name": "Pulse Smartwatch",
+      "revenue": 352866.8,
+      "profit": 184957.82,
+      "orders": 721,
+      "units": 2006,
+      "margin_pct": 52.4,
+      "return_rate_pct": 4.4
+    },
+    {
+      "name": "Modular Bookshelf",
+      "revenue": 310845.7,
+      "profit": 161375.44,
+      "orders": 615,
+      "units": 1682,
+      "margin_pct": 51.9,
+      "return_rate_pct": 5.0
+    },
+    {
+      "name": "PureAir Mini Purifier",
+      "revenue": 215366.6,
+      "profit": 122429.1,
+      "orders": 617,
+      "units": 1711,
+      "margin_pct": 56.8,
+      "return_rate_pct": 1.9
+    }
+  ],
+  "weak_products": [
+    {
+      "name": "Apex Laptop Air 13",
+      "revenue": 1950919.9,
+      "profit": 639456.42,
+      "orders": 878,
+      "units": 2396,
+      "margin_pct": 32.8,
+      "return_rate_pct": 2.6
+    },
+    {
+      "name": "Apex Laptop Pro 14",
+      "revenue": 2832877.3,
+      "profit": 939475.38,
+      "orders": 968,
+      "units": 2685,
+      "margin_pct": 33.2,
+      "return_rate_pct": 5.4
+    },
+    {
+      "name": "Atlas Standing Desk",
+      "revenue": 626409.0,
+      "profit": 303698.21,
+      "orders": 458,
+      "units": 1266,
+      "margin_pct": 48.5,
+      "return_rate_pct": 3.7
+    },
+    {
+      "name": "Ergo Office Chair",
+      "revenue": 475304.4,
+      "profit": 233767.71,
+      "orders": 718,
+      "units": 1931,
+      "margin_pct": 49.2,
+      "return_rate_pct": 4.3
+    },
+    {
+      "name": "Nova Bluetooth Speaker",
+      "revenue": 173041.6,
+      "profit": 88931.04,
+      "orders": 944,
+      "units": 2429,
+      "margin_pct": 51.4,
+      "return_rate_pct": 3.1
+    }
+  ],
+  "category_mix": [
+    {
+      "name": "Technology",
+      "revenue": 4783797.2,
+      "profit": 1578931.8,
+      "orders": 1846,
+      "units": 5081,
+      "margin_pct": 33.0,
+      "return_rate_pct": 4.1
+    },
+    {
+      "name": "Furniture",
+      "revenue": 1412559.1,
+      "profit": 698841.36,
+      "orders": 1791,
+      "units": 4879,
+      "margin_pct": 49.5,
+      "return_rate_pct": 4.4
+    },
+    {
+      "name": "Electronics",
+      "revenue": 902023.2,
+      "profit": 468531.21,
+      "orders": 2533,
+      "units": 6867,
+      "margin_pct": 51.9,
+      "return_rate_pct": 4.1
+    },
+    {
+      "name": "Home",
+      "revenue": 589411.75,
+      "profit": 329239.74,
+      "orders": 1733,
+      "units": 4765,
+      "margin_pct": 55.9,
+      "return_rate_pct": 3.6
+    },
+    {
+      "name": "Apparel",
+      "revenue": 346458.0,
+      "profit": 183841.4,
+      "orders": 2857,
+      "units": 7876,
+      "margin_pct": 53.1,
+      "return_rate_pct": 6.7
+    },
+    {
+      "name": "Outdoor",
+      "revenue": 172071.9,
+      "profit": 94925.65,
+      "orders": 1876,
+      "units": 5308,
+      "margin_pct": 55.2,
+      "return_rate_pct": 4.1
+    }
+  ],
+  "region_mix": [
+    {
+      "name": "West",
+      "revenue": 2570767.7,
+      "profit": 1043750.93,
+      "orders": 3863,
+      "units": 10713,
+      "margin_pct": 40.6,
+      "return_rate_pct": 4.7
+    },
+    {
+      "name": "North",
+      "revenue": 2467855.5,
+      "profit": 994848.07,
+      "orders": 3562,
+      "units": 9911,
+      "margin_pct": 40.3,
+      "return_rate_pct": 4.7
+    },
+    {
+      "name": "South",
+      "revenue": 1795015.45,
+      "profit": 739352.61,
+      "orders": 2976,
+      "units": 8017,
+      "margin_pct": 41.2,
+      "return_rate_pct": 4.7
+    },
+    {
+      "name": "Central",
+      "revenue": 1372682.5,
+      "profit": 576359.55,
+      "orders": 2235,
+      "units": 6135,
+      "margin_pct": 42.0,
+      "return_rate_pct": 4.4
+    }
+  ],
+  "channel_mix": [
+    {
+      "name": "Online",
+      "revenue": 3795825.1,
+      "profit": 1553945.04,
+      "orders": 6031,
+      "units": 16364,
+      "margin_pct": 40.9,
+      "return_rate_pct": 5.5
+    },
+    {
+      "name": "Retail",
+      "revenue": 2584474.35,
+      "profit": 1050090.69,
+      "orders": 3891,
+      "units": 10775,
+      "margin_pct": 40.6,
+      "return_rate_pct": 3.9
+    },
+    {
+      "name": "Partner",
+      "revenue": 1245248.7,
+      "profit": 509748.41,
+      "orders": 1800,
+      "units": 5106,
+      "margin_pct": 40.9,
+      "return_rate_pct": 4.4
+    },
+    {
+      "name": "Inside Sales",
+      "revenue": 580773.0,
+      "profit": 240527.02,
+      "orders": 914,
+      "units": 2531,
+      "margin_pct": 41.4,
+      "return_rate_pct": 3.3
+    }
+  ],
+  "customer_mix": [
+    {
+      "name": "Consumer",
+      "revenue": 4863192.3,
+      "profit": 1979878.88,
+      "orders": 8331,
+      "units": 20190,
+      "margin_pct": 40.7,
+      "return_rate_pct": 4.9
+    },
+    {
+      "name": "Enterprise",
+      "revenue": 1691574.25,
+      "profit": 692136.87,
+      "orders": 1287,
+      "units": 7128,
+      "margin_pct": 40.9,
+      "return_rate_pct": 4.0
+    },
+    {
+      "name": "Small Business",
+      "revenue": 1651554.6,
+      "profit": 682295.41,
+      "orders": 3018,
+      "units": 7458,
+      "margin_pct": 41.3,
+      "return_rate_pct": 4.3
+    }
+  ],
+  "payment_mix": [
+    {
+      "name": "Corporate Invoice",
+      "orders": 2632
+    },
+    {
+      "name": "Net Banking",
+      "orders": 2541
+    },
+    {
+      "name": "Wallet",
+      "orders": 2508
+    },
+    {
+      "name": "Credit Card",
+      "orders": 2502
+    },
+    {
+      "name": "UPI",
+      "orders": 2453
+    }
+  ],
+  "insights": [
+    "Online is the highest-revenue channel, but Retail delivers stronger margin stability because of lower return exposure.",
+    "Technology and Electronics drive premium revenue, while Apparel needs tighter returns management because its return rate is above portfolio average.",
+    "Q4 discounting increases order volume; the dashboard highlights where discount depth begins to dilute profit margin.",
+    "Enterprise orders produce larger baskets, making them a strong target for account-based retention campaigns."
+  ]
+}

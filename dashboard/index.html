@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sales Data Analysis Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Portfolio Analytics Project</p>
+        <h1>Sales Data Analysis Dashboard</h1>
+      </div>
+      <div class="topbar-actions">
+        <button id="resetFilters" type="button">Reset</button>
+        <a href="../data/processed/sales_transactions_clean.csv">Clean CSV</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="filters" aria-label="Dashboard filters">
+        <label>
+          Year
+          <select id="yearFilter"></select>
+        </label>
+        <label>
+          Region
+          <select id="regionFilter"></select>
+        </label>
+        <label>
+          Channel
+          <select id="channelFilter"></select>
+        </label>
+        <label>
+          Category
+          <select id="categoryFilter"></select>
+        </label>
+        <label>
+          Segment
+          <select id="segmentFilter"></select>
+        </label>
+      </section>
+
+      <section class="kpi-grid" aria-label="Key performance indicators">
+        <article class="kpi">
+          <span>Revenue</span>
+          <strong id="kpiRevenue">$0</strong>
+          <small id="kpiRevenueDelta">Filtered sales</small>
+        </article>
+        <article class="kpi">
+          <span>Profit</span>
+          <strong id="kpiProfit">$0</strong>
+          <small id="kpiMargin">Margin</small>
+        </article>
+        <article class="kpi">
+          <span>Orders</span>
+          <strong id="kpiOrders">0</strong>
+          <small id="kpiAov">AOV</small>
+        </article>
+        <article class="kpi">
+          <span>Return Rate</span>
+          <strong id="kpiReturns">0%</strong>
+          <small id="kpiUnits">Units sold</small>
+        </article>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="panel panel-wide">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Revenue Trend</p>
+              <h2>Monthly Performance</h2>
+            </div>
+            <span id="trendNote"></span>
+          </div>
+          <canvas id="trendChart" height="260"></canvas>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Product Mix</p>
+              <h2>Category Revenue</h2>
+            </div>
+          </div>
+          <canvas id="categoryChart" height="260"></canvas>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Market View</p>
+              <h2>Region Ranking</h2>
+            </div>
+          </div>
+          <div id="regionBars" class="bars"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Channel Economics</p>
+              <h2>Revenue vs Margin</h2>
+            </div>
+          </div>
+          <div id="channelBars" class="bars"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Customer Behavior</p>
+              <h2>Segment Contribution</h2>
+            </div>
+          </div>
+          <div id="segmentBars" class="bars"></div>
+        </article>
+
+        <article class="panel panel-wide">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Drill Down</p>
+              <h2>Top Products</h2>
+            </div>
+            <span id="tableCount"></span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th>Category</th>
+                  <th>Revenue</th>
+                  <th>Profit</th>
+                  <th>Orders</th>
+                  <th>Margin</th>
+                  <th>Return Rate</th>
+                </tr>
+              </thead>
+              <tbody id="productTable"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Decision Support</p>
+              <h2>Actionable Insights</h2>
+            </div>
+          </div>
+          <ul id="insightList" class="insights"></ul>
+        </article>
+      </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
